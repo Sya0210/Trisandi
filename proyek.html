@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+    <title>Proyek &amp; Inspirasi | Trisandi Furniture Tasikmalaya</title>
+<meta name="description" content="Galeri proyek kitchen set, backdrop TV, kamar set, lemari, dan interior usaha buatan Trisandi Furniture. Cari berdasarkan kategori dan lokasi."/><meta name="robots" content="index,follow"/><meta name="theme-color" content="#0a324c"/>
+<meta property="og:type" content="website"/><meta property="og:locale" content="id_ID"/><meta property="og:site_name" content="Trisandi Furniture"/><meta property="og:title" content="Proyek &amp; Inspirasi | Trisandi Furniture Tasikmalaya"/><meta property="og:description" content="Galeri proyek kitchen set, backdrop TV, kamar set, lemari, dan interior usaha buatan Trisandi Furniture. Cari berdasarkan kategori dan lokasi."/><link rel="canonical" href="https://fann0210.github.io/Trisandi-Furniture-V7/proyek.html"/><meta property="og:url" content="https://fann0210.github.io/Trisandi-Furniture-V7/proyek.html"/><meta property="og:image" content="https://fann0210.github.io/Trisandi-Furniture-V7/img_projects/kitchen_1/Kitchenset_1.jpg"/><meta name="twitter:card" content="summary_large_image"/>
+<link rel="icon" href="favicon.png"/><link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="proyek">
+    <a class="skip" href="#main">Lewati ke konten</a>
+<div id="siteHeader"></div>
+<main id="main">
+
+    <section class="page-banner">
+      <div class="container">
+        <span class="tag">Portofolio Pengerjaan</span>
+        <h1>Katalog Proyek Custom &amp; Inspirasi Ruang</h1>
+        <p>
+          Cari atau filter hasil pengerjaan berdasarkan kategori, bahan, atau
+          kota.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <input
+            type="search"
+            id="proyekSearch"
+            name="q"
+            aria-label="Cari proyek"
+            autocomplete="off"
+            placeholder="Cari model, bahan HPL, atau kota (misal: Kitchen Set, Bandung)…"
+          />
+          <select id="proyekCategory" name="cat" aria-label="Kategori proyek">
+            <option value="all">Semua Kategori</option>
+            <option value="kitchen">Kitchen Set &amp; Mini Bar</option>
+            <option value="backdrop">Backdrop TV &amp; Wallboard</option>
+            <option value="wardrobe">Wardrobe &amp; Kamar</option>
+            <option value="komersial">Kantor &amp; Resepsionis</option>
+          </select>
+          <button type="button" class="btn btn-primary btn-sm" id="proyekReset">
+            Reset
+          </button>
+        </div>
+
+        <p class="sr-only" id="proyekStatus" role="status"></p>
+        <h2 class="sr-only">Daftar proyek</h2>
+        <div class="grid-3" id="proyekGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="sec-top">
+          <div>
+            <span class="tag">Lookbook</span>
+            <h2>Inspirasi Paduan Material &amp; Warna</h2>
+          </div>
+        </div>
+        <div class="grid-3" id="lookbookGrid"></div>
+      </div>
+    </section>
+
+    <div class="modal" id="detailModal" aria-hidden="true">
+      <div class="modal-bg" id="modalBg"></div>
+      <div role="dialog" aria-modal="true" aria-label="Detail proyek" class="modal-box">
+        <button
+          type="button"
+          class="modal-close"
+          id="modalClose"
+          aria-label="Tutup"
+        >
+          &times;
+        </button>
+        <div id="modalBody"></div>
+      </div>
+    </div>
+
+    </main>
+<div id="siteFooter"></div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script><script src="gl3d.js"></script>
+  </body>
+</html>

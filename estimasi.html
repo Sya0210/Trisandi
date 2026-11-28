@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <title>Hitung Estimasi Harga Furniture Custom | Trisandi Furniture</title>
+<meta name="description" content="Kalkulator estimasi harga kitchen set, backdrop TV, dan lemari custom. Isi ukuran, lihat perkiraan biaya, lalu lanjut konsultasi via WhatsApp."/><meta name="robots" content="index,follow"/><meta name="theme-color" content="#0a324c"/>
+<meta property="og:type" content="website"/><meta property="og:locale" content="id_ID"/><meta property="og:site_name" content="Trisandi Furniture"/><meta property="og:title" content="Hitung Estimasi Harga Furniture Custom | Trisandi Furniture"/><meta property="og:description" content="Kalkulator estimasi harga kitchen set, backdrop TV, dan lemari custom. Isi ukuran, lihat perkiraan biaya, lalu lanjut konsultasi via WhatsApp."/><link rel="canonical" href="https://fann0210.github.io/Trisandi-Furniture-V7/estimasi.html"/><meta property="og:url" content="https://fann0210.github.io/Trisandi-Furniture-V7/estimasi.html"/><meta property="og:image" content="https://fann0210.github.io/Trisandi-Furniture-V7/img_projects/kitchen_1/Kitchenset_1.jpg"/><meta name="twitter:card" content="summary_large_image"/>
+<link rel="icon" href="favicon.png"/><link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="estimasi">
+  <a class="skip" href="#main">Lewati ke konten</a>
+<div id="siteHeader"></div>
+<main id="main">
+
+  <section class="page-banner">
+    <div class="container">
+      <span class="tag">Simulasi &amp; Order</span>
+      <h1>Kalkulator Meter Lari &amp; Konsultasi WA</h1>
+      <p>Hitung gambaran biaya awal per meter lari lalu kirim detailnya langsung ke WhatsApp Trisandi Furniture.</p>
+    </div>
+  </section>
+
+  <section class="section section-soft">
+    <div class="container split-panel">
+      <div class="box-white">
+        <h2>Kalkulator Estimasi Meter Lari</h2>
+        <p class="est-summary" style="color: var(--mut);">Estimasi kasar awal sebelum survei lokasi &amp; finalisasi desain.</p>
+
+        <div class="field">
+          <label for="calcItem">Jenis Item</label>
+          <select id="calcItem"></select>
+        </div>
+
+        <div class="field">
+          <label for="calcTier">Paket Bahan &amp; Finishing</label>
+          <select id="calcTier">
+            <option value="standard">Standar (Multiplek + HPL Standar)</option>
+            <option value="pro">Favorit (Multiplek + HPL Motif + Slow Motion)</option>
+            <option value="premium">Premium / Detail Khusus</option>
+          </select>
+        </div>
+
+        <div class="form-grid-2">
+          <div class="field">
+            <label for="calcLength">Panjang / Meter Lari (m')</label>
+            <input type="number" id="calcLength" name="panjang" inputmode="decimal" autocomplete="off" min="0.5" max="50" step="0.5" value="2.5" />
+          </div>
+          <div class="field">
+            <label for="calcUnits">Jumlah Unit</label>
+            <input type="number" id="calcUnits" name="unit" inputmode="numeric" autocomplete="off" min="1" max="20" step="1" value="1" />
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="check-row">
+            <input type="checkbox" id="calcLed" />
+            <span>Tambah LED Strip / aksen khusus (+Rp 250.000 / unit)</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="box-dark">
+        <p class="sr-only" id="calcLive" role="status"></p>
+        <span class="tag">Hasil Estimasi Awal</span>
+        <div id="calcRateText" style="font-size: 0.88rem; color: #c3d6e2;">-</div>
+        <div class="est-amount" id="calcTotalText">Rp 0</div>
+        <p class="est-summary" id="calcDescText">-</p>
+
+        <div class="est-meta">
+          <div><span>Total Meter Lari</span><strong id="calcMetersText">0 m'</strong></div>
+          <div><span>Ilustrasi DP (30%)</span><strong id="calcDpText">Rp 0</strong></div>
+        </div>
+
+        <button type="button" class="btn btn-light btn-full" id="sendCalcWa">
+          Kirim Hasil Estimasi ke WhatsApp
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container split-panel">
+      <div>
+        <span class="tag">Form Detail Ruangan</span>
+        <h2>Punya Ukuran atau Foto Referensi Sendiri?</h2>
+        <p style="color: var(--mut); margin-top: 0.5rem;">
+          Lengkapi form di samping untuk menjadwalkan konsultasi atau survei (Tasikmalaya &amp; sekitarnya, serta pengiriman ke seluruh Indonesia).
+        </p>
+      </div>
+
+      <form class="box-white" id="waDetailForm">
+        <div class="form-grid-2">
+          <div class="field">
+            <label for="namaKlien">Nama</label>
+            <input type="text" id="namaKlien" name="nama" autocomplete="name" placeholder="Contoh: Budi Santoso…" required />
+          </div>
+          <div class="field">
+            <label for="kotaKlien">Kota / Lokasi</label>
+            <input type="text" id="kotaKlien" name="kota" autocomplete="address-level2" placeholder="Contoh: Tasikmalaya…" required />
+          </div>
+        </div>
+
+        <div class="form-grid-2">
+          <div class="field">
+            <label for="jenisKebutuhan">Kebutuhan Custom</label>
+            <select id="jenisKebutuhan">
+              <option value="Kitchen Set & Mini Bar">Kitchen Set &amp; Mini Bar</option>
+              <option value="Backdrop TV & Wallboard">Backdrop TV &amp; Wallboard</option>
+              <option value="Wardrobe / Lemari Custom">Wardrobe / Lemari Custom</option>
+              <option value="Meja Resepsionis / Kantor">Meja Resepsionis / Kantor</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="ukuranKlien">Perkiraan Ukuran</label>
+            <input type="text" id="ukuranKlien" name="ukuran" autocomplete="off" placeholder="Contoh: 3 m x 2,5 m…" />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="catatanKlien">Catatan Desain / Bahan</label>
+          <textarea id="catatanKlien" name="catatan" autocomplete="off" rows="3" placeholder="Tulis konsep atau bahan yang diinginkan…"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">Kirim ke WhatsApp Admin</button>
+      </form>
+    </div>
+  </section>
+
+  </main>
+<div id="siteFooter"></div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script><script src="gl3d.js"></script>
+</body>
+</html>
